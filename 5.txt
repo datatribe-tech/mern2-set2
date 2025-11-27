@@ -1,0 +1,30 @@
+populate an html table with student names from two arrays
+(merge two arrays and remove duplicates before populating)
+
+const std1 = [
+    "Aarav",
+    "Diya",
+    "Vikram",
+    "Ananya",
+    "Rahul",
+    "Meera",
+    "Siddharth",
+    "Priya",
+    "Kiran",
+    "Roshni"
+];
+
+const std2 = [
+    "Harsh",
+    "Sneha",
+    "Kiran",
+    "Kabir",
+    "Lavanya",
+    "Manoj",
+    "Ishita",
+    "Vikram",
+    "Tanish",
+    "Ritika",
+    "Devika",
+    "Yash"
+]
